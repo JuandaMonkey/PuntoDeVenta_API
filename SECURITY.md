@@ -17,10 +17,11 @@ ConnectionStrings__PostgreSQL=postgresql://user:password@host:port/database?sslm
 - Credenciales NO en appsettings.json (producción)
 - SSL/TLS habilitado (sslmode=require)
 - channel_binding=require para prevenir MITM
+- Contraseñas almacenadas con hash BCrypt (`BCrypt.Net-Next`), nunca en texto plano
+  - Hash al registrar: `BCrypt.Net.BCrypt.HashPassword(contraseña)`
 
 **OWASP A03:2021 - Injection**
-- Usar parámetros preparados en Dapper
-- No concatenar queries
+- Usar parámetros preparados en Dapper (parámetros `@nombre`, sin concatenar queries)
 
 **OWASP A06:2021 - Vulnerable & Outdated Components**
 - Mantener Npgsql y Dapper actualizados
