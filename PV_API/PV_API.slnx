@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="../PV_API.Data/PV_API.Data.csproj" />
+  <Project Path="../PV_API.DTOs/PV_API.DTOs.csproj" />
+  <Project Path="../PV_API.Model/PV_API.Model.csproj" />
+  <Project Path="PV_API.csproj" />
+</Solution>
