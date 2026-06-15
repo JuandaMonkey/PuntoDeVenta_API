@@ -3,19 +3,20 @@
   "WorkspaceRootPath": "C:\\PV\\PV_API\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{90E304B8-AAD1-D2A1-3895-2C747E16002F}|PV_API.csproj|c:\\pv\\pv_api\\controllers\\clientecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90E304B8-AAD1-D2A1-3895-2C747E16002F}|PV_API.csproj|solutionrelative:controllers\\clientecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{289D7C75-AF57-B8CB-59B0-F5E526FAD543}|..\\PV_API.Data\\PV_API.Data.csproj|c:\\pv\\pv_api.data\\repositories\\clienterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{289D7C75-AF57-B8CB-59B0-F5E526FAD543}|..\\PV_API.Data\\PV_API.Data.csproj|c:\\pv\\pv_api.data\\postgresqlconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3082E5D0-152B-8F78-B001-913BAD15C0B9}|..\\PV_API.Model\\PV_API.Model.csproj|c:\\pv\\pv_api.model\\clientemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{289D7C75-AF57-B8CB-59B0-F5E526FAD543}|..\\PV_API.Data\\PV_API.Data.csproj|c:\\pv\\pv_api.data\\interface\\iclienterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{35EAABE6-1AD6-7FBD-3CDF-4F6A9EF9A222}|..\\PV_API.DTOs\\PV_API.DTOs.csproj|c:\\pv\\pv_api.dtos\\cliente\\clientedto.cs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{35EAABE6-1AD6-7FBD-3CDF-4F6A9EF9A222}|..\\PV_API.DTOs\\PV_API.DTOs.csproj|c:\\pv\\pv_api.dtos\\cliente\\clientefilterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{35EAABE6-1AD6-7FBD-3CDF-4F6A9EF9A222}|..\\PV_API.DTOs\\PV_API.DTOs.csproj|c:\\pv\\pv_api.dtos\\cliente\\clientedeletedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{35EAABE6-1AD6-7FBD-3CDF-4F6A9EF9A222}|..\\PV_API.DTOs\\PV_API.DTOs.csproj|c:\\pv\\pv_api.dtos\\cliente\\clientecreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -30,63 +31,67 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "ClienteController.cs",
+              "DocumentMoniker": "C:\\PV\\PV_API\\Controllers\\ClienteController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ClienteController.cs",
+              "ToolTip": "C:\\PV\\PV_API\\Controllers\\ClienteController.cs",
+              "RelativeToolTip": "Controllers\\ClienteController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA1wBMAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T16:18:51.96Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "PostgreSQLConfiguration.cs",
               "DocumentMoniker": "C:\\PV\\PV_API.Data\\PostgreSQLConfiguration.cs",
               "RelativeDocumentMoniker": "..\\PV_API.Data\\PostgreSQLConfiguration.cs",
               "ToolTip": "C:\\PV\\PV_API.Data\\PostgreSQLConfiguration.cs",
               "RelativeToolTip": "..\\PV_API.Data\\PostgreSQLConfiguration.cs",
-              "ViewState": "AgIAAAEAAAAAAAAAAAAwwBIAAAAgAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-15T02:23:02.354Z",
+              "WhenOpened": "2026-06-15T15:43:43.519Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ClienteRepository.cs",
+              "DocumentMoniker": "C:\\PV\\PV_API.Data\\Repositories\\ClienteRepository.cs",
+              "RelativeDocumentMoniker": "..\\PV_API.Data\\Repositories\\ClienteRepository.cs",
+              "ToolTip": "C:\\PV\\PV_API.Data\\Repositories\\ClienteRepository.cs",
+              "RelativeToolTip": "..\\PV_API.Data\\Repositories\\ClienteRepository.cs",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAIwBQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T15:42:00.756Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IClienteRepository.cs",
+              "DocumentMoniker": "C:\\PV\\PV_API.Data\\Interface\\IClienteRepository.cs",
+              "RelativeDocumentMoniker": "..\\PV_API.Data\\Interface\\IClienteRepository.cs",
+              "ToolTip": "C:\\PV\\PV_API.Data\\Interface\\IClienteRepository.cs",
+              "RelativeToolTip": "..\\PV_API.Data\\Interface\\IClienteRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T15:41:27.236Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "ClienteDeleteDTO.cs",
-              "DocumentMoniker": "C:\\PV\\PV_API.DTOs\\Cliente\\ClienteDeleteDTO.cs",
-              "RelativeDocumentMoniker": "..\\PV_API.DTOs\\Cliente\\ClienteDeleteDTO.cs",
-              "ToolTip": "C:\\PV\\PV_API.DTOs\\Cliente\\ClienteDeleteDTO.cs",
-              "RelativeToolTip": "..\\PV_API.DTOs\\Cliente\\ClienteDeleteDTO.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAmAAAAAAAAAA==",
+              "Title": "ClienteCreateDTO.cs",
+              "DocumentMoniker": "C:\\PV\\PV_API.DTOs\\Cliente\\ClienteCreateDTO.cs",
+              "RelativeDocumentMoniker": "..\\PV_API.DTOs\\Cliente\\ClienteCreateDTO.cs",
+              "ToolTip": "C:\\PV\\PV_API.DTOs\\Cliente\\ClienteCreateDTO.cs",
+              "RelativeToolTip": "..\\PV_API.DTOs\\Cliente\\ClienteCreateDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAABjAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-15T02:21:40.665Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "ClienteFilterDTO.cs",
-              "DocumentMoniker": "C:\\PV\\PV_API.DTOs\\Cliente\\ClienteFilterDTO.cs",
-              "RelativeDocumentMoniker": "..\\PV_API.DTOs\\Cliente\\ClienteFilterDTO.cs",
-              "ToolTip": "C:\\PV\\PV_API.DTOs\\Cliente\\ClienteFilterDTO.cs",
-              "RelativeToolTip": "..\\PV_API.DTOs\\Cliente\\ClienteFilterDTO.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-15T02:20:21.202Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "ClienteDTO.cs.cs",
-              "DocumentMoniker": "C:\\PV\\PV_API.DTOs\\Cliente\\ClienteDTO.cs.cs",
-              "RelativeDocumentMoniker": "..\\PV_API.DTOs\\Cliente\\ClienteDTO.cs.cs",
-              "ToolTip": "C:\\PV\\PV_API.DTOs\\Cliente\\ClienteDTO.cs.cs",
-              "RelativeToolTip": "..\\PV_API.DTOs\\Cliente\\ClienteDTO.cs.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-15T02:15:20.941Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "ClienteModel.cs",
-              "DocumentMoniker": "C:\\PV\\PV_API.Model\\ClienteModel.cs",
-              "RelativeDocumentMoniker": "..\\PV_API.Model\\ClienteModel.cs",
-              "ToolTip": "C:\\PV\\PV_API.Model\\ClienteModel.cs",
-              "RelativeToolTip": "..\\PV_API.Model\\ClienteModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBEAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-15T02:10:26.017Z"
+              "WhenOpened": "2026-06-15T15:31:27.582Z",
+              "EditorCaption": ""
             }
           ]
         }
