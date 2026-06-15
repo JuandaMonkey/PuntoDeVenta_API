@@ -47,5 +47,31 @@ namespace PV_API.Data.Repositories
                 throw new Exception($"Error al crear el usuario.");
             }
         }
+
+        public async Task<int> PostUsuarioCliente(UsuarioCreateClienteDTO usuario)
+        {
+            try
+            {
+                await using var database = DbConnection();
+                await database.OpenAsync();
+
+                string sqlquery = "select * from fun_registerUsuarioCliente(@usuario::text, @contrasenaEncriptada::text, @claveReferencia::int);";
+
+                var clave = (await database.QuerySingleAsync<int>(
+                    sqlquery,
+                    new { 
+                        usuario = usuario.usuario.ToLower(),
+                        contrasenaEncriptada = BCrypt.Net.BCrypt.HashPassword(usuario.contraseña.ToLower()),
+                        claveReferencia = usuario.claveReferencia
+                    },
+                    commandTimeout: 300));
+
+                return clave;
+            }
+            catch (Exception)
+            {
+                throw new Exception($"Error al crear el usuario.");
+            }
+        }
     }
 }

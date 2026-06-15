@@ -10,5 +10,7 @@ namespace PV_API.Data.Interface
     public interface IUsuarioRepository
     {
         public Task<int> PostUsuario(UsuarioCreateDTO usuario);
+
+        public Task<int> PostUsuarioCliente(UsuarioCreateClienteDTO usuario);
     }
 }

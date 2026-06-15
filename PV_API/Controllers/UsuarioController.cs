@@ -28,5 +28,19 @@ namespace PV_API.Controllers
                 return StatusCode(500, new { exito = false, mensaje = ex.Message });
             }
         }
+
+        [HttpPost("PostUsuarioCliente")]
+        public async Task<ActionResult<object>> PostUsuarioCliente([FromBody] UsuarioCreateClienteDTO usuario)
+        {
+            try
+            {
+                var nuevoUsuario = await _usuarioRepository.PostUsuarioCliente(usuario);
+                return Ok(new { exito = true, mensaje = "Usuario creado correctamente." });
+            }
+            catch (Exception ex)
+            {
+                return StatusCode(500, new { exito = false, mensaje = ex.Message });
+            }
+        }
     }
 }
