@@ -1,3 +1,4 @@
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using PV_API.Data.Interface;
 using PV_API.DTOs.Cliente;
@@ -7,6 +8,7 @@ namespace PV_API.Controllers
 {
     [ApiController]
     [Route("[controller]")]
+    [Authorize(Roles = "admin,empleado")]
     public class ClienteController : ControllerBase
     {
         private readonly IClienteRepository _clienteRepository;
